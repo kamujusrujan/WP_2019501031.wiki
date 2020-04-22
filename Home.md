@@ -1,4 +1,4 @@
-# Welcome to the WP_2019501031 wiki!
+# Project 1
 
 ## [Search](https://github.com/kamujusrujan/WP_2019501031/wiki/Search-Page)
 ## [Book review ](https://github.com/kamujusrujan/WP_2019501031/wiki/Book-Page)
