@@ -6,7 +6,7 @@
  Implement the user review functionality.
 
 ## To do list
-* Come up with a schema to store user reviews 
+* Database to store user reviews and possible relations with other tables
 * Implement a user review section so that users can review the book
 
 ## Implementation 
@@ -33,12 +33,14 @@
 
 2. Implemented in a way such that it takes the rating score from 1 to 5 and review description from user.
 
-3. Taking these inputs from user and sends a POST request to the book page. Before adding to the database, we have to handle duplicate error key raised by SQLAlchemy when we trying to insert multiple rows of same primary key.
+3. Taking these inputs from user and sends a POST request to the book page. Before adding to the database, we have to handle duplicate error key which can  be raised by SQLAlchemy when we trying to insert multiple rows of same primary key.
 
 
 
 
-
+## Note
+1. The user should be logged in to proceed with any of the functionality provided
+2. Careful when inserting data into tables, make sure to run a query to find any existing row  
 
 
 
